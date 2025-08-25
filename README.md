@@ -1,2 +1,2 @@
-# estudo-logica-com-python
+# estudos-logica-com-python
 Repositório de estudo de lógica de programação com python!
